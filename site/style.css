@@ -70,16 +70,13 @@ a:focus-visible {
   text-decoration: none;
 }
 
-.brand-mark {
-  display: grid;
-  width: 2rem;
-  height: 2rem;
-  place-items: center;
+.brand-logo {
+  display: block;
+  width: 2.5rem;
+  height: 2.5rem;
   border: 1px solid rgb(226 189 115 / 65%);
   border-radius: 0.65rem;
-  color: var(--accent);
-  font-family: Georgia, serif;
-  font-size: 1.25rem;
+  object-fit: cover;
 }
 
 nav,

@@ -3,15 +3,16 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Fluctlight is an Android video recorder with local playback and optional Google Drive backup.">
+    <meta name="description" content="Fluctlight is an Android video recorder with local playback and optional Cloud Storage backup.">
     <meta name="theme-color" content="#10131a">
     <title>Fluctlight — Android video recorder</title>
+    <link rel="icon" href="./assets/fluctlight-app-icon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="./style.css">
   </head>
   <body>
     <header class="site-header">
       <a class="brand" href="./index.html" aria-label="Fluctlight home">
-        <span class="brand-mark" aria-hidden="true">F</span>
+        <img class="brand-logo" src="./assets/fluctlight-app-icon.svg" alt="">
         <span>Fluctlight</span>
       </a>
       <nav aria-label="Main navigation">
@@ -48,16 +49,16 @@
         </article>
         <article class="card">
           <span class="card-index">03</span>
-          <h2>Optional Drive backup</h2>
-          <p>Automatic Google Drive backup can be controlled in Settings. Uploaded videos are playable MP4 files and are not encrypted by Fluctlight.</p>
+          <h2>Optional Cloud Storage</h2>
+          <p>Automatic Cloud Storage backup can be controlled in Settings. Uploaded videos are playable MP4 files and are not encrypted by Fluctlight.</p>
         </article>
       </section>
 
       <section class="notice">
         <p class="eyebrow">BEFORE YOU ENABLE BACKUP</p>
         <p>
-          Drive backup is enabled by default. Uploads go to a Fluctlight-managed
-          Google Drive account as unencrypted MP4 files. If location tagging is
+          Cloud Storage backup is enabled by default. Uploads go to
+          Fluctlight-managed Cloud Storage as unencrypted MP4 files. If location tagging is
           enabled, coordinates can appear in the video and the file description.
           Review the <a href="./privacy.html">privacy policy</a> for details.
         </p>
